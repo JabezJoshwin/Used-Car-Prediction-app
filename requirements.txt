@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn==1.7.2
+joblib
+streamlit
+matplotlib
+seaborn
+# xgboost is optional; train.py will use it if available
+xgboost
+pytest
